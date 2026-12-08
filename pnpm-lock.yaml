@@ -7,7 +7,7 @@ settings:
 overrides:
   '@typescript-eslint/eslint-plugin': ^6.21.0
   '@typescript-eslint/parser': ^6.21.0
-  '@types/react': ^18.3.12
+  '@types/react': ^18.3.32
 
 importers:
 
@@ -27,7 +27,7 @@ importers:
         version: 6.19.7(react@18.3.1)
       '@web3modal/wagmi':
         specifier: ^3.5.7
-        version: 3.5.7(@types/react@18.3.31)(@wagmi/core@1.4.13(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4))(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))
+        version: 3.5.7(@types/react@18.3.32)(@wagmi/core@1.4.13(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4))(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))
       classnames:
         specifier: ^2.5.1
         version: 2.5.1
@@ -54,7 +54,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-focus-lock:
         specifier: ^2.13.7
-        version: 2.13.7(@types/react@18.3.31)(react@18.3.1)
+        version: 2.13.7(@types/react@18.3.32)(react@18.3.1)
       react-helmet-async:
         specifier: ^1.3.0
         version: 1.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -75,7 +75,7 @@ importers:
         version: 1.21.4(typescript@5.9.3)(zod@3.22.4)
       wagmi:
         specifier: ^1.4.13
-        version: 1.4.13(@types/react@18.3.31)(immer@9.0.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
+        version: 1.4.13(@types/react@18.3.32)(immer@9.0.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
     devDependencies:
       '@nomiclabs/hardhat-ethers':
         specifier: ^2.2.3
@@ -94,7 +94,7 @@ importers:
         version: 6.10.0(@testing-library/dom@10.4.2)
       '@testing-library/react':
         specifier: ^16.3.3
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@testing-library/user-event':
         specifier: ^14.6.8
         version: 14.6.8(@testing-library/dom@10.4.2)
@@ -111,11 +111,11 @@ importers:
         specifier: ^16.11.7
         version: 16.18.126
       '@types/react':
-        specifier: ^18.3.12
-        version: 18.3.31
+        specifier: ^18.3.32
+        version: 18.3.32
       '@types/react-dom':
         specifier: ^18.3.7
-        version: 18.3.7(@types/react@18.3.31)
+        version: 18.3.7(@types/react@18.3.32)
       '@types/react-input-autosize':
         specifier: ^2.2.4
         version: 2.2.4
@@ -1981,7 +1981,7 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@testing-library/dom': ^10.0.0
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       '@types/react-dom': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
       react-dom: ^18.0.0 || ^19.0.0
@@ -2075,7 +2075,7 @@ packages:
   '@types/react-dom@18.3.7':
     resolution: {integrity: sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ7EOsvhI3CfAXwzPfO8Qwuxd40nepsYKqyyVQnTdEfv68q91yLcKrQ==}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
 
   '@types/react-input-autosize@2.2.4':
     resolution: {integrity: sha512-7O028jRZHZo3mj63h3HSvB0WpvPXNWN86sajHTi0+CtjA4Ym+DFzO9RzrSbfFURe5ZWsq6P72xk7MInI6aGWJA==}
@@ -2086,8 +2086,8 @@ packages:
   '@types/react-router@5.1.20':
     resolution: {integrity: sha512-jGjmu/ZqS7FjSH6owMcD5qpq19+1RS9DeVRqfl1FeBMxTDQAGwlMWOcs52NDoXaNKyG3d1cYQFMs9rCrb88o9Q==}
 
-  '@types/react@18.3.31':
-    resolution: {integrity: sha512-vfEqpXTvwT91yhmwdfouStN2hSKwTvyRs8qpLfADyrq/kxDw0hZM7Wk9Ug1FELj8hIby+S/+kQCSRFF32nv2Qw==}
+  '@types/react@18.3.32':
+    resolution: {integrity: sha512-hKTeN+STHjfr2eS1uLImPsGpmIQD5SD8DUTQ+14zSne5CTwRpYh25ggOKG/pFIs2r0JmNYrSv4ZqIL07ipSvOA==}
 
   '@types/semver@7.8.0':
     resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
@@ -2574,7 +2574,7 @@ packages:
     engines: {node: '>= 8'}
 
   api3-dao@https://codeload.github.com/api3dao/api3-dao/tar.gz/0b8bb17fbda0161d5d9fff00ed4562b91cc27af6:
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/api3dao/api3-dao/tar.gz/0b8bb17fbda0161d5d9fff00ed4562b91cc27af6}
+    resolution: {gitHosted: true, integrity: sha512-Nz3cobH0Q2fbQAjhXNX4umem5UjsRmsoXXRwgZbo5wQR1iqFwS7BB1X/XJw5LK2ocXDCba2CQDmLy7xCiKX+CQ==, tarball: https://codeload.github.com/api3dao/api3-dao/tar.gz/0b8bb17fbda0161d5d9fff00ed4562b91cc27af6}
     version: 0.1.0
 
   arch@3.0.0:
@@ -5312,7 +5312,7 @@ packages:
   react-focus-lock@2.13.7:
     resolution: {integrity: sha512-20lpZHEQrXPb+pp1tzd4ULL6DyO5D2KnR0G69tTDdydrmNhU7pdFmbQUYVyHUgp+xN29IuFR0PVuhOmvaZL9Og==}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
     peerDependenciesMeta:
       '@types/react':
@@ -6215,7 +6215,7 @@ packages:
     resolution: {integrity: sha512-jQL3lRnocaFtu3V00JToYz/4QkNWswxijDaCVNZRiRTO3HQDLsdu1ZtmIUvV4yPp+rvWm5j0y0TG/S61cuijTg==}
     engines: {node: '>=10'}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
     peerDependenciesMeta:
       '@types/react':
@@ -6225,7 +6225,7 @@ packages:
     resolution: {integrity: sha512-Fedw0aZvkhynoPYlA5WXrMCAMm+nSWdZt6lzJQ7Ok8S6Q+VsHmHpRWndVRJ8Be0ZbkfPc5LRYH+5XrzXcEeLRQ==}
     engines: {node: '>=10'}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc
     peerDependenciesMeta:
       '@types/react':
@@ -6268,7 +6268,7 @@ packages:
     resolution: {integrity: sha512-1XfIxnUXzyswPAPXo1P3Pdx2mq/pIqZICkWN60Hby0d9Iqb+MEIpqgYVlbflvHdrp2YR/q3jyKWRPJJ100yxaw==}
     engines: {node: '>=12.20.0'}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       react: '>=16.8'
     peerDependenciesMeta:
       '@types/react':
@@ -6649,7 +6649,7 @@ packages:
     resolution: {integrity: sha512-CHOUy7mu3lbD6o6LJLfllpjkzhHXSBlX8B9+qPddUsIfeF5S/UZ5q0kmCsnRqT1UHFQZchNFDDzMbQsuesHWlw==}
     engines: {node: '>=12.7.0'}
     peerDependencies:
-      '@types/react': ^18.3.12
+      '@types/react': ^18.3.32
       immer: '>=9.0.6'
       react: '>=16.8'
     peerDependenciesMeta:
@@ -9070,15 +9070,15 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
 
-  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.31))(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@testing-library/dom': 10.4.2
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     optionalDependencies:
-      '@types/react': 18.3.31
-      '@types/react-dom': 18.3.7(@types/react@18.3.31)
+      '@types/react': 18.3.32
+      '@types/react-dom': 18.3.7(@types/react@18.3.32)
 
   '@testing-library/user-event@14.6.8(@testing-library/dom@10.4.2)':
     dependencies:
@@ -9147,26 +9147,26 @@ snapshots:
 
   '@types/prop-types@15.7.15': {}
 
-  '@types/react-dom@18.3.7(@types/react@18.3.31)':
+  '@types/react-dom@18.3.7(@types/react@18.3.32)':
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
   '@types/react-input-autosize@2.2.4':
     dependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
   '@types/react-router-dom@5.3.3':
     dependencies:
       '@types/history': 4.7.11
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       '@types/react-router': 5.1.20
 
   '@types/react-router@5.1.20':
     dependencies:
       '@types/history': 4.7.11
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
-  '@types/react@18.3.31':
+  '@types/react@18.3.32':
     dependencies:
       '@types/prop-types': 15.7.15
       csstype: 3.2.3
@@ -9420,14 +9420,14 @@ snapshots:
 
   '@vue/shared@3.5.44': {}
 
-  '@wagmi/connectors@3.1.11(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)':
+  '@wagmi/connectors@3.1.11(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)':
     dependencies:
       '@coinbase/wallet-sdk': 3.9.3(supports-color@8.1.1)
       '@safe-global/safe-apps-provider': 0.18.6(typescript@5.9.3)(zod@3.22.4)
       '@safe-global/safe-apps-sdk': 8.1.0(typescript@5.9.3)(zod@3.22.4)
-      '@walletconnect/ethereum-provider': 2.11.0(@types/react@18.3.31)(react@18.3.1)
+      '@walletconnect/ethereum-provider': 2.11.0(@types/react@18.3.32)(react@18.3.1)
       '@walletconnect/legacy-provider': 2.0.0
-      '@walletconnect/modal': 2.6.2(@types/react@18.3.31)(react@18.3.1)
+      '@walletconnect/modal': 2.6.2(@types/react@18.3.32)(react@18.3.1)
       '@walletconnect/utils': 2.11.0
       abitype: 0.8.7(typescript@5.9.3)(zod@3.22.4)
       eventemitter3: 4.0.7
@@ -9464,13 +9464,13 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@wagmi/core@1.4.13(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)':
+  '@wagmi/core@1.4.13(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)':
     dependencies:
-      '@wagmi/connectors': 3.1.11(@types/react@18.3.31)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
+      '@wagmi/connectors': 3.1.11(@types/react@18.3.32)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
       abitype: 0.8.7(typescript@5.9.3)(zod@3.22.4)
       eventemitter3: 4.0.7
       viem: 1.21.4(typescript@5.9.3)(zod@3.22.4)
-      zustand: 4.5.7(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)
+      zustand: 4.5.7(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -9566,13 +9566,13 @@ snapshots:
     dependencies:
       tslib: 1.14.1
 
-  '@walletconnect/ethereum-provider@2.11.0(@types/react@18.3.31)(react@18.3.1)':
+  '@walletconnect/ethereum-provider@2.11.0(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@walletconnect/jsonrpc-http-connection': 1.0.8
       '@walletconnect/jsonrpc-provider': 1.0.14
       '@walletconnect/jsonrpc-types': 1.0.4
       '@walletconnect/jsonrpc-utils': 1.0.8
-      '@walletconnect/modal': 2.6.2(@types/react@18.3.31)(react@18.3.1)
+      '@walletconnect/modal': 2.6.2(@types/react@18.3.32)(react@18.3.1)
       '@walletconnect/sign-client': 2.11.0
       '@walletconnect/types': 2.11.0
       '@walletconnect/universal-provider': 2.11.0
@@ -9742,16 +9742,16 @@ snapshots:
       '@walletconnect/safe-json': 1.0.2
       pino: 7.11.0
 
-  '@walletconnect/modal-core@2.6.2(@types/react@18.3.31)(react@18.3.1)':
+  '@walletconnect/modal-core@2.6.2(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      valtio: 1.11.2(@types/react@18.3.31)(react@18.3.1)
+      valtio: 1.11.2(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - react
 
-  '@walletconnect/modal-ui@2.6.2(@types/react@18.3.31)(react@18.3.1)':
+  '@walletconnect/modal-ui@2.6.2(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@walletconnect/modal-core': 2.6.2(@types/react@18.3.31)(react@18.3.1)
+      '@walletconnect/modal-core': 2.6.2(@types/react@18.3.32)(react@18.3.1)
       lit: 2.8.0
       motion: 10.16.2
       qrcode: 1.5.3
@@ -9759,10 +9759,10 @@ snapshots:
       - '@types/react'
       - react
 
-  '@walletconnect/modal@2.6.2(@types/react@18.3.31)(react@18.3.1)':
+  '@walletconnect/modal@2.6.2(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@walletconnect/modal-core': 2.6.2(@types/react@18.3.31)(react@18.3.1)
-      '@walletconnect/modal-ui': 2.6.2(@types/react@18.3.31)(react@18.3.1)
+      '@walletconnect/modal-core': 2.6.2(@types/react@18.3.32)(react@18.3.1)
+      '@walletconnect/modal-ui': 2.6.2(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - react
@@ -9943,11 +9943,11 @@ snapshots:
     dependencies:
       dayjs: 1.11.10
 
-  '@web3modal/core@3.5.7(@types/react@18.3.31)(react@18.3.1)':
+  '@web3modal/core@3.5.7(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@web3modal/common': 3.5.7
       '@web3modal/wallet': 3.5.7
-      valtio: 1.11.2(@types/react@18.3.31)(react@18.3.1)
+      valtio: 1.11.2(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - react
@@ -9956,45 +9956,45 @@ snapshots:
     dependencies:
       buffer: 6.0.3
 
-  '@web3modal/scaffold-react@3.5.7(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@web3modal/scaffold-react@3.5.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@web3modal/scaffold': 3.5.7(@types/react@18.3.31)(react@18.3.1)
+      '@web3modal/scaffold': 3.5.7(@types/react@18.3.32)(react@18.3.1)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
 
-  '@web3modal/scaffold-utils@3.5.7(@types/react@18.3.31)(react@18.3.1)':
+  '@web3modal/scaffold-utils@3.5.7(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@web3modal/polyfills': 3.5.7
-      '@web3modal/scaffold': 3.5.7(@types/react@18.3.31)(react@18.3.1)
-      valtio: 1.11.2(@types/react@18.3.31)(react@18.3.1)
+      '@web3modal/scaffold': 3.5.7(@types/react@18.3.32)(react@18.3.1)
+      valtio: 1.11.2(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - react
 
-  '@web3modal/scaffold-vue@3.5.7(@types/react@18.3.31)(react@18.3.1)(vue@3.5.44(typescript@5.9.3))':
+  '@web3modal/scaffold-vue@3.5.7(@types/react@18.3.32)(react@18.3.1)(vue@3.5.44(typescript@5.9.3))':
     dependencies:
-      '@web3modal/scaffold': 3.5.7(@types/react@18.3.31)(react@18.3.1)
+      '@web3modal/scaffold': 3.5.7(@types/react@18.3.32)(react@18.3.1)
       vue: 3.5.44(typescript@5.9.3)
     transitivePeerDependencies:
       - '@types/react'
       - react
 
-  '@web3modal/scaffold@3.5.7(@types/react@18.3.31)(react@18.3.1)':
+  '@web3modal/scaffold@3.5.7(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
       '@web3modal/common': 3.5.7
-      '@web3modal/core': 3.5.7(@types/react@18.3.31)(react@18.3.1)
+      '@web3modal/core': 3.5.7(@types/react@18.3.32)(react@18.3.1)
       '@web3modal/ui': 3.5.7
       lit: 3.1.0
     transitivePeerDependencies:
       - '@types/react'
       - react
 
-  '@web3modal/siwe@3.5.7(@types/react@18.3.31)(typescript@5.9.3)':
+  '@web3modal/siwe@3.5.7(@types/react@18.3.32)(typescript@5.9.3)':
     dependencies:
-      '@web3modal/core': 3.5.7(@types/react@18.3.31)(react@18.3.1)
-      '@web3modal/scaffold-utils': 3.5.7(@types/react@18.3.31)(react@18.3.1)
+      '@web3modal/core': 3.5.7(@types/react@18.3.32)(react@18.3.1)
+      '@web3modal/scaffold-utils': 3.5.7(@types/react@18.3.32)(react@18.3.1)
     optionalDependencies:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
@@ -10009,17 +10009,17 @@ snapshots:
       lit: 3.1.0
       qrcode: 1.5.3
 
-  '@web3modal/wagmi@3.5.7(@types/react@18.3.31)(@wagmi/core@1.4.13(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4))(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))':
+  '@web3modal/wagmi@3.5.7(@types/react@18.3.32)(@wagmi/core@1.4.13(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4))(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))':
     dependencies:
-      '@wagmi/core': 1.4.13(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
+      '@wagmi/core': 1.4.13(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
       '@web3modal/polyfills': 3.5.7
-      '@web3modal/scaffold': 3.5.7(@types/react@18.3.31)(react@18.3.1)
-      '@web3modal/scaffold-react': 3.5.7(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@web3modal/scaffold-utils': 3.5.7(@types/react@18.3.31)(react@18.3.1)
-      '@web3modal/scaffold-vue': 3.5.7(@types/react@18.3.31)(react@18.3.1)(vue@3.5.44(typescript@5.9.3))
+      '@web3modal/scaffold': 3.5.7(@types/react@18.3.32)(react@18.3.1)
+      '@web3modal/scaffold-react': 3.5.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@web3modal/scaffold-utils': 3.5.7(@types/react@18.3.32)(react@18.3.1)
+      '@web3modal/scaffold-vue': 3.5.7(@types/react@18.3.32)(react@18.3.1)(vue@3.5.44(typescript@5.9.3))
       viem: 1.21.4(typescript@5.9.3)(zod@3.22.4)
     optionalDependencies:
-      '@web3modal/siwe': 3.5.7(@types/react@18.3.31)(typescript@5.9.3)
+      '@web3modal/siwe': 3.5.7(@types/react@18.3.32)(typescript@5.9.3)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       vue: 3.5.44(typescript@5.9.3)
@@ -13332,17 +13332,17 @@ snapshots:
 
   react-fast-compare@3.2.2: {}
 
-  react-focus-lock@2.13.7(@types/react@18.3.31)(react@18.3.1):
+  react-focus-lock@2.13.7(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.10
       focus-lock: 1.3.6
       prop-types: 15.8.1
       react: 18.3.1
       react-clientside-effect: 1.2.8(react@18.3.1)
-      use-callback-ref: 1.3.3(@types/react@18.3.31)(react@18.3.1)
-      use-sidecar: 1.1.3(@types/react@18.3.31)(react@18.3.1)
+      use-callback-ref: 1.3.3(@types/react@18.3.32)(react@18.3.1)
+      use-sidecar: 1.1.3(@types/react@18.3.32)(react@18.3.1)
     optionalDependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
   react-helmet-async@1.3.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
@@ -14318,20 +14318,20 @@ snapshots:
       punycode: 1.4.1
       qs: 6.17.1
 
-  use-callback-ref@1.3.3(@types/react@18.3.31)(react@18.3.1):
+  use-callback-ref@1.3.3(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       react: 18.3.1
       tslib: 2.9.1
     optionalDependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
-  use-sidecar@1.1.3(@types/react@18.3.31)(react@18.3.1):
+  use-sidecar@1.1.3(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       detect-node-es: 1.1.0
       react: 18.3.1
       tslib: 2.9.1
     optionalDependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
 
   use-sync-external-store@1.2.0(react@18.3.1):
     dependencies:
@@ -14360,12 +14360,12 @@ snapshots:
 
   v8-compile-cache-lib@3.0.1: {}
 
-  valtio@1.11.2(@types/react@18.3.31)(react@18.3.1):
+  valtio@1.11.2(@types/react@18.3.32)(react@18.3.1):
     dependencies:
       proxy-compare: 2.5.1
       use-sync-external-store: 1.2.0(react@18.3.1)
     optionalDependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       react: 18.3.1
 
   value-equal@1.0.1: {}
@@ -14477,12 +14477,12 @@ snapshots:
     dependencies:
       xml-name-validator: 5.0.0
 
-  wagmi@1.4.13(@types/react@18.3.31)(immer@9.0.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4):
+  wagmi@1.4.13(@types/react@18.3.32)(immer@9.0.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4):
     dependencies:
       '@tanstack/query-sync-storage-persister': 4.44.0
       '@tanstack/react-query': 4.44.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tanstack/react-query-persist-client': 4.44.0(@tanstack/react-query@4.44.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
-      '@wagmi/core': 1.4.13(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
+      '@wagmi/core': 1.4.13(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1)(supports-color@8.1.1)(typescript@5.9.3)(viem@1.21.4(typescript@5.9.3)(zod@3.22.4))(zod@3.22.4)
       abitype: 0.8.7(typescript@5.9.3)(zod@3.22.4)
       react: 18.3.1
       use-sync-external-store: 1.7.0(react@18.3.1)
@@ -14747,10 +14747,10 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zustand@4.5.7(@types/react@18.3.31)(immer@9.0.21)(react@18.3.1):
+  zustand@4.5.7(@types/react@18.3.32)(immer@9.0.21)(react@18.3.1):
     dependencies:
       use-sync-external-store: 1.7.0(react@18.3.1)
     optionalDependencies:
-      '@types/react': 18.3.31
+      '@types/react': 18.3.32
       immer: 9.0.21
       react: 18.3.1
