@@ -108,7 +108,7 @@ importers:
         specifier: ^10.0.10
         version: 10.0.10
       '@types/node':
-        specifier: ^16.11.7
+        specifier: ^16.18.126
         version: 16.18.126
       '@types/react':
         specifier: ^18.3.12

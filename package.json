@@ -2,10 +2,10 @@
   "name": "api3-dao-dashboard",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.19.0",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
-    "node": ">=24",
-    "pnpm": "^11.19.0"
+    "node": ">=24.24.0",
+    "pnpm": "^11.29.1"
   },
   "scripts": {
     "build": "vite build",
@@ -88,7 +88,7 @@
     "@typechain/ethers-v5": "^11.1.2",
     "@types/lodash": "^4.17.27",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^16.11.7",
+    "@types/node": "^16.18.126",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
     "@types/react-input-autosize": "^2.2.4",

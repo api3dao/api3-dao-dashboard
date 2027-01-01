@@ -1,6 +1,6 @@
 # This Dockerfile builds a mainnet version for Api3 DAO dashboard
 
-FROM node:24-alpine AS builder
+FROM node:24.24.0-alpine AS builder
 ARG VITE_MAINNET_PROVIDER_URL
 # The mainnet provider URL is required at build time
 ENV VITE_MAINNET_PROVIDER_URL=$VITE_MAINNET_PROVIDER_URL
